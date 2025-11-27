@@ -1,0 +1,89 @@
+<!-- 
+File: index.html
+Fenil Patel
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HW4 Part 2 – Multiplication Table with Sliders & Tabs</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/themes/smoothness/jquery-ui.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <h1>HW4 Part 2 – Multiplication Table</h1>
+    <p>Fenil Patel – COMP 4610 GUI I</p>
+
+    <div id="tabs">
+        <ul>
+            <li><a href="#tab-input">Parameters</a></li>
+        </ul>
+
+        <div id="tab-input">
+            <h2>Table Parameters</h2>
+
+            <form id="multForm" novalidate>
+                <table id="form_table">
+                    <tr>
+                        <td><label for="minCol">Minimum Column Value:</label></td>
+                        <td>
+                            <input type="number" id="minCol" name="minCol" value="1">
+                            <div id="minColSlider" class="slider"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="maxCol">Maximum Column Value:</label></td>
+                        <td>
+                            <input type="number" id="maxCol" name="maxCol" value="5">
+                            <div id="maxColSlider" class="slider"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="minRow">Minimum Row Value:</label></td>
+                        <td>
+                            <input type="number" id="minRow" name="minRow" value="1">
+                            <div id="minRowSlider" class="slider"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="maxRow">Maximum Row Value:</label></td>
+                        <td>
+                            <input type="number" id="maxRow" name="maxRow" value="5">
+                            <div id="maxRowSlider" class="slider"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <button type="submit">Save Table as New Tab</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+
+            <h2>Current Table Preview</h2>
+            <div id="previewTable"></div>
+
+            <h2>Manage Saved Tabs</h2>
+            <div id="tabManagement">
+                <p>Select one or more saved tables to delete:</p>
+                <div id="tabList">
+                </div>
+                <button type="button" id="deleteSelectedTabs">Delete Selected Tabs</button>
+            </div>
+        </div>
+
+
+    </div>
+
+</body>
+</html>
